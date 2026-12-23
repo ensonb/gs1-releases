@@ -1,6 +1,6 @@
 # GS1 Scanner downloads
 
-Latest build: **2026.12.23-1246**
+Latest build: **2026.12.23-1627**
 
 [Download the APK](https://github.com/ensonb/gs1-releases/releases/latest/download/gs1-scanner.apk)
 
